@@ -9,3 +9,6 @@ The name hider in the menu works well for operators but not as well for members 
 
 **Java enderpreals**-------------------
 You can build cross-dimensional stasis chambers.
+***
+Invis Killer---------------------------INPROGRESS
+If you are invisible and you kill someone, your name is not revealed in chat.
